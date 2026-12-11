@@ -1,0 +1,6 @@
+{
+  "name": "RAJ AI Core",
+  "description": "Autonomous coding engine, multi-file generator, isolated sandbox runner, error debugger, and benchmarked version workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
